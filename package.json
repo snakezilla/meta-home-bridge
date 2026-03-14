@@ -1,0 +1,46 @@
+{
+  "name": "meta-home-bridge",
+  "version": "0.1.0",
+  "description": "Bridge Meta AI Ray-Ban glasses to Home Assistant for voice-controlled smart home",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "login": "tsx src/login.ts",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "lint": "biome check src/",
+    "format": "biome format --write src/"
+  },
+  "keywords": [
+    "meta",
+    "ray-ban",
+    "smart-glasses",
+    "home-assistant",
+    "smart-home",
+    "voice-control",
+    "iot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "home-assistant-js-websocket": "^9.4.0",
+    "puppeteer": "^23.11.0",
+    "fuse.js": "^7.0.0",
+    "ws": "^8.18.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@types/node": "^22.10.0",
+    "@types/ws": "^8.5.13",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
