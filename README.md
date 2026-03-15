@@ -35,6 +35,77 @@
 - 💬 **Confirmations** - Get responses back in Messenger
 - 🐳 **Docker Ready** - Easy deployment on any server
 
+## Supported Systems
+
+### Meta Glasses
+
+| Device | Status |
+|--------|--------|
+| Meta Ray-Ban Smart Glasses (Gen 2) | ✅ Supported |
+| Meta Ray-Ban Smart Glasses (Gen 1) | ✅ Supported |
+| Meta Ray-Ban Display | ✅ Supported |
+| Oakley Meta Vanguard | ✅ Supported |
+
+### Smart Home Platforms
+
+Via Home Assistant, this bridge works with **2,000+ integrations** including:
+
+#### Lighting Systems
+| System | Protocol | Notes |
+|--------|----------|-------|
+| **Lutron** | Caseta, RadioRA 2/3, HomeWorks | Full dimming support |
+| **Philips Hue** | Zigbee | Colors, scenes, rooms |
+| **LIFX** | WiFi | Direct cloud or local |
+| **Nanoleaf** | WiFi | Panels, bulbs, strips |
+| **Govee** | WiFi/Bluetooth | Full color control |
+| **WiZ** | WiFi | Scenes and colors |
+| **IKEA Trådfri** | Zigbee | Bulbs, blinds, outlets |
+| **Sengled** | Zigbee | Bulbs and strips |
+| **Yeelight** | WiFi | Full color support |
+| **Tuya/Smart Life** | WiFi | Thousands of devices |
+
+#### Smart Home Hubs
+| Hub | Integration |
+|-----|-------------|
+| **SmartThings** | Cloud + Local |
+| **Hubitat** | Local API |
+| **Wink** | Cloud |
+| **Vera/Ezlo** | Local |
+| **Homey** | Cloud |
+
+#### Protocols (via adapters)
+| Protocol | Adapter |
+|----------|---------|
+| **Z-Wave** | USB stick (Zooz, Aeotec) |
+| **Zigbee** | USB stick (Sonoff, ConBee) |
+| **Matter/Thread** | Native in HA |
+| **Bluetooth** | Built-in |
+| **KNX** | IP Gateway |
+| **Insteon** | Hub or PLM |
+
+#### Other Supported Devices
+- **Switches & Outlets**: TP-Link Kasa, Wemo, Meross, Shelly
+- **Thermostats**: Nest, Ecobee, Honeywell, Tado
+- **Blinds & Shades**: Lutron Serena, IKEA, Somfy, Hunter Douglas
+- **Garage Doors**: MyQ, Chamberlain, Tailwind
+- **Locks**: August, Schlage, Yale, Kwikset
+- **Fans**: Bond, Hunter, Casablanca
+- **Media**: Sonos, Roku, Apple TV, Plex
+- **Vacuums**: Roomba, Roborock, Ecovacs
+
+#### Voice Assistant Comparison
+
+| Feature | Meta Home Bridge | Alexa | Google Home | Siri |
+|---------|-----------------|-------|-------------|------|
+| Works with Meta Glasses | ✅ | ❌ | ❌ | ❌ |
+| Hands-free activation | ✅ "Hey Meta" | Needs Echo | Needs speaker | Needs device |
+| Works outdoors | ✅ | ❌ | ❌ | ❌ |
+| Home Assistant native | ✅ | Via skill | Via integration | Via HomeKit |
+| Local processing | ✅ | ❌ | ❌ | Partial |
+| Custom commands | ✅ | Limited | Limited | Limited |
+
+> **Full list**: See [Home Assistant Integrations](https://www.home-assistant.io/integrations/) for all 2,000+ supported devices and services.
+
 ## Supported Commands
 
 | Command | Example |
@@ -58,7 +129,7 @@
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/meta-home-bridge.git
+git clone https://github.com/snakezilla/meta-home-bridge.git
 cd meta-home-bridge
 ```
 
